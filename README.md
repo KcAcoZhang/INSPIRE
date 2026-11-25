@@ -37,7 +37,7 @@ INSPIRE/
 ├── data.py                  # Chronological TKG loader, on-demand one-hop history index, and stream runner
 ├── metrics.py               # Raw full-catalog ranking, endpoint-role breakdown, and emerging-answer cohort micro/macro MRR
 ├── utils.py                 # Deterministic seeding, JSON I/O, hashing, and BERT text embedding extractor
-├── supplementary_tables.pdf # Complete supplementary experimental tables (full six-metric, paired, and efficiency tables)
+├── supplemental_material.pdf # Complete supplemental material (full six-metric, paired, and efficiency tables)
 ├── requirements.txt         # Minimal Python dependencies
 └── LICENSE                  # MIT License
 ```
@@ -227,7 +227,7 @@ Endpoint-role and emerging-answer cohort MRR of **INSPIRE**:
 | **ICEWS05-15** | 0.2114 | 0.3125 | 0.1094 | 0.2878 | 0.1581 |
 | **GDELT** | 0.2176 | 0.1072 | 0.000134 | 0.1639 | 0.1272 |
 
-Full six-metric tables, paired cross-stage ablations, calibration controls, and extended efficiency measurements are provided in [`supplementary_tables.pdf`](./supplementary_tables.pdf).
+Full six-metric tables, paired cross-stage ablations, calibration controls, and extended efficiency measurements are provided in [`supplemental_material.pdf`](./supplemental_material.pdf).
 
 ---
 
