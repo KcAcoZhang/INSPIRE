@@ -4,7 +4,7 @@ Official PyTorch implementation and supplementary material for:
 
 > **From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs** (Submitted to VLDB 2027 Dec.)
 
-> Jinchuan Zhang, Lei Gao, Hongyu Jiang, Chong Mu, Chenang Cai, and Ke Yan
+> Jinchuan Zhang, Lei Gao, Hongyu Jiang, Chong Mu, Chenang Cai, and Ke Yan (Corresponding Author)
 
 ---
 
