@@ -244,7 +244,7 @@ If you find this code or paper useful in your research, please cite:
 ```bibtex
 @article{zhang2026inspire,
   title   = {From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs},
-  author  = {Zhang, Jinchuan and Gao, Lei and Jiang, Hongyu and Mu, Chong and Cai, Chenang and Yan, Ke},
+  author  = {Zhang, Jinchuan and Gao, Lei and Jiang, Hongyu and Mu, Chong and Cai, Chenang and Yan, Ke*},
   year    = {2026}
 }
 ```
