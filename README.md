@@ -20,7 +20,7 @@ Temporal knowledge graphs (TKGs) continually introduce *emerging entities* whose
 2. **Stage II — Correlated Individual Evidence Adaptation (`EvidenceAdapter`, *EA*)**:
    - Freezes the validation-selected Stage I predictor and external embeddings, adding only **197,507** inference parameters ($d_\theta = 768$) or **230,275** ($d_\theta = 1024$).
    - Combines a **Semantic Prior (SP)** from fixed entity text vectors with **Long-Range Evidence (LRE)** queues ($K=32$ distinct facts across the full revealed prefix) and **Correlated Evidence Weighting (CEW)** via Cholesky-solved generalized least squares ($C_e = I + \gamma H_e H_e^\top$, $\gamma = 0.5$) for translational Gaussian residual ranking ($\alpha > 0$).
-   - Optimizes under **Debiased Balanced Supervision**: support-stratified cross-entropy, **Role-Balanced Supervision (RBS)** with **Co-Answer Set Supervision (CSS)**, training-only prior-odds debiasing ($\mathbf{b}_ \mathrm{train}}$, discarded at evaluation), and soft gauge-fixing residual alignment ($ \lambda_{\mathrm{align}} = 0.2$).
+   - Optimizes under **Debiased Balanced Supervision**: support-stratified cross-entropy, **Role-Balanced Supervision (RBS)** with **Co-Answer Set Supervision (CSS)**, training-only prior-odds debiasing ($\mathbf{b}_ {\mathrm{train}}$, discarded at evaluation), and soft gauge-fixing residual alignment ($ \lambda_{\mathrm{align}} = 0.2$).
 
 3. **Role- and Cohort-Aware Evaluation**:
    - Evaluates raw, full-catalog bidirectional ranking decomposed into **Emerging**, **Answer-new**, **Query-new**, and **Both-new** endpoint roles, natural support strata ($0, 1, 2\text{--}5, 6\text{--}10, >10$), and longitudinal **emerging-answer cohort** query-micro and answer-entity macro MRR.
