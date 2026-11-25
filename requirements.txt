@@ -1,0 +1,5 @@
+torch>=2.0.0
+numpy>=1.22.0
+tqdm>=4.64.0
+# Optional: only required if extracting BERT entity text embeddings from scratch
+transformers>=4.30.0

@@ -1,0 +1,35 @@
+# Datasets & precomputed caches (obtain from TransFIR; see README.md)
+/data/
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Trained model checkpoints & experiment outputs
+/outputs/
+/checkpoints/
+/results/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
